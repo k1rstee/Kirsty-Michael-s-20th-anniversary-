@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirsty & Michael | 20 Years</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #15130f;
+  color: #f4e9d2;
+  font-family: Georgia, serif;
+}
+header {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(#0008,#000b),
+  url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1400')
+  center/cover;
+}
+.gold { color: #d9b875; }
+h1 { font-size: clamp(38px, 9vw, 65px); }
+h2 { font-weight: normal; }
+section {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 30px 22px;
+  text-align: center;
+}
+.panel {
+  background: #211e18;
+  border: 1px solid #a98b54;
+  border-radius: 12px;
+  padding: 25px;
+}
+label {
+  display: block;
+  text-align: left;
+  margin: 15px 0 7px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  background: #f8f1e5;
+  border: 1px solid #c5a66c;
+  border-radius: 5px;
+  font-size: 16px;
+}
+button {
+  margin-top: 22px;
+  padding: 15px 28px;
+  background: #d9b875;
+  color: #17130d;
+  border: 0;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #d9b875;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <p class="gold">TWENTY YEARS OF LOVE</p>
+  <h1>Kirsty & Michael</h1>
+  <h2 class="gold">20th Wedding Anniversary</h2>
+  <p>Two decades. Countless memories. One special celebration.</p>
+  <p class="gold">YOU ARE INVITED</p>
+</header>
+
+<section>
+  <h2 class="gold">Let's Celebrate</h2>
+  <p>We would love you to join us as we celebrate
+  twenty wonderful years of marriage.</p>
+  <div class="panel">
+    <h2 class="gold">The Celebration</h2>
+    <p>Date: TO BE CONFIRMED</p>
+    <p>Time: TO BE CONFIRMED</p>
+    <p>Venue: TO BE CONFIRMED</p>
+  </div>
+</section>
+
+<section>
+  <div class="panel">
+    <h2 class="gold">Kindly RSVP</h2>
+    <p>Please let us know if you can join us.</p>
+
+    <form action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST">
+
+      <label>Your name</label>
+      <input name="Guest name" required>
+
+      <label>Will you be attending?</label>
+      <select name="Attendance" required>
+        <option value="">Please select</option>
+        <option>Yes, delighted to attend</option>
+        <option>Sorry, unable to attend</option>
+      </select>
+
+      <label>Number of guests (including yourself)</label>
+      <input type="number" name="Number of guests"
+             min="1" max="20" required>
+
+      <label>Would you like overnight accommodation?</label>
+      <select name="Accommodation">
+        <option>No, thank you</option>
+        <option>Yes, please contact me</option>
+      </select>
+
+      <label>Message to Kirsty & Michael</label>
+      <textarea name="Message" rows="4"></textarea>
+
+      <button type="submit">Send RSVP</button>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="panel">
+    <h2 class="gold">Overnight Accommodation</h2>
+    <p>Want to make a night of it?</p>
+    <p>Accommodation details and prices will be
+    provided here.</p>
+    <p class="gold">Payment instructions coming soon.</p>
+  </div>
+</section>
+
+<footer>
+  With love, Kirsty & Michael
+  <p>We can't wait to celebrate with you!</p>
+</footer>
+
+</body>
+</html>
